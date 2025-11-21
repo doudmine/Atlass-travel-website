@@ -37,7 +37,7 @@ const TourDetails: React.FC = () => {
          {/* Immersive Hero Image */}
          <div className="relative h-[60vh] overflow-hidden">
             <img
-               src={`https://picsum.photos/1920/1080?random=${tour.imageSeed}`}
+               src={tour.image || `https://picsum.photos/1920/1080?random=${tour.imageSeed}`}
                alt={tour.title[language]}
                className="w-full h-full object-cover"
             />

@@ -23,6 +23,7 @@ export interface Tour {
   price: string; // Price often remains numeric/symbolic, but could be localized if currency changes
   rating: number;
   imageSeed: number;
+  image?: string;
   category: 'Agadir' | 'Taghazout' | 'Transfer' | 'Excursion';
 }
 

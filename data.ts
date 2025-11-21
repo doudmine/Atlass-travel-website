@@ -1,5 +1,7 @@
 import { Tour, Testimonial } from './types';
 
+export const heroImage = "/images/hero.svg"; // Placeholder, user should replace this file
+
 export const tours: Tour[] = [
   {
     id: 1,
@@ -22,14 +24,15 @@ export const tours: Tour[] = [
       zgh: "ⵔⵣⴼ ⵙⵓⵇ ⴰⵎⵇⵇⵔⴰⵏ ⴳ ⵍⵎⵖⵔⵉⴱ ⵙ ⵓⴳⴳⴰⵔ ⵏ 6000 ⵜⵃⴰⵏⵓⵜⵉⵏ. ⵜⴰⵔⵎⵉⵜ ⴰⴷ ⵜⴰⵎⴰⵣⵉⵖⵜ ⴰⵔ ⴽ ⵜⵜⴰⵊⵊⴰ ⴰⴷ ⵜⴽⵛⵎⵜ ⴳ ⵜⵓⵙⵙⵏⴰ ⵜⴰⴷⵖⴰⵔⴰⵏⵜ."
     },
     highlights: {
-        en: ["Visit Souk El Had", "Free time for shopping", "Hotel Pickup & Drop-off", "Local tips"],
-        fr: ["Visite du Souk El Had", "Temps libre pour le shopping", "Transfert hôtel inclus", "Conseils locaux"],
-        ar: ["زيارة سوق الأحد", "وقت حر للتسوق", "نقل الفندق", "نصائح محلية"],
-        zgh: ["ⵔⵣⴼ ⵙⵓⵇ ⵍⵃⴷ", "ⴰⵣⵎⵣ ⵏ ⵜⵙⵖⵉⵜ", "ⴰⵙⵉⵡⴹ ⵏ ⵓⵙⵏⵙⵓ", "ⵜⵉⵡⵉⵙⵉ ⵜⴰⴷⵖⴰⵔⴰⵏⵜ"]
+      en: ["Visit Souk El Had", "Free time for shopping", "Hotel Pickup & Drop-off", "Local tips"],
+      fr: ["Visite du Souk El Had", "Temps libre pour le shopping", "Transfert hôtel inclus", "Conseils locaux"],
+      ar: ["زيارة سوق الأحد", "وقت حر للتسوق", "نقل الفندق", "نصائح محلية"],
+      zgh: ["ⵔⵣⴼ ⵙⵓⵇ ⵍⵃⴷ", "ⴰⵣⵎⵣ ⵏ ⵜⵙⵖⵉⵜ", "ⴰⵙⵉⵡⴹ ⵏ ⵓⵙⵏⵙⵓ", "ⵜⵉⵡⵉⵙⵉ ⵜⴰⴷⵖⴰⵔⴰⵏⵜ"]
     },
     price: "£10 (≈ €12)",
     rating: 5.0,
     imageSeed: 101,
+    image: "/images/souk.svg",
     category: 'Agadir'
   },
   {
@@ -53,10 +56,10 @@ export const tours: Tour[] = [
       zgh: "ⴰⵊⵊ ⵜⴰⵎⴷⵉⵏⵜ ⴷ ⴽⵛⵎ ⵖⵔ 'ⵜⵏⵣⵔⵓⴼⵜ ⵜⴰⵎⵥⵢⴰⵏⵜ'. ⵔⵣⴼ ⵉⴼⵔⴰⵏ ⵏ ⵉⴳⵔⴰⵎⵏ ⴷ ⵜⴰⴳⴰⵏⵜ ⵏ ⵎⴰⵙⵙⴰ ⴷ ⵛⵛ ⵉⵎⴽⵍⵉ ⴰⵎⴰⵣⵉⵖ."
     },
     highlights: {
-        en: ["Massa Nature Reserve", "Fisherman Caves", "Berber Lunch", "Youssef Ben Tachfine Dam"],
-        fr: ["Réserve naturelle de Massa", "Grottes des pêcheurs", "Déjeuner berbère", "Barrage Youssef Ben Tachfine"],
-        ar: ["محمية ماسة", "كهوف الصيادين", "غداء أمازيغي", "سد يوسف بن تاشفين"],
-        zgh: ["ⵜⴰⴳⴰⵏⵜ ⵏ ⵎⴰⵙⵙⴰ", "ⵉⴼⵔⴰⵏ ⵏ ⵉⴳⵔⴰⵎⵏ", "ⵉⵎⴽⵍⵉ ⴰⵎⴰⵣⵉⵖ", "ⵙⵙⴷ ⵢⵓⵙⴼ ⴱⵏ ⵜⴰⵛⴼⵉⵏ"]
+      en: ["Massa Nature Reserve", "Fisherman Caves", "Berber Lunch", "Youssef Ben Tachfine Dam"],
+      fr: ["Réserve naturelle de Massa", "Grottes des pêcheurs", "Déjeuner berbère", "Barrage Youssef Ben Tachfine"],
+      ar: ["محمية ماسة", "كهوف الصيادين", "غداء أمازيغي", "سد يوسف بن تاشفين"],
+      zgh: ["ⵜⴰⴳⴰⵏⵜ ⵏ ⵎⴰⵙⵙⴰ", "ⵉⴼⵔⴰⵏ ⵏ ⵉⴳⵔⴰⵎⵏ", "ⵉⵎⴽⵍⵉ ⴰⵎⴰⵣⵉⵖ", "ⵙⵙⴷ ⵢⵓⵙⴼ ⴱⵏ ⵜⴰⵛⴼⵉⵏ"]
     },
     price: "£30 (≈ €35)",
     rating: 5.0,
@@ -84,10 +87,10 @@ export const tours: Tour[] = [
       zgh: "ⵙⴼⵓⵊⵊ ⵙ 2 ⵜⵙⵔⴰⴳⵉⵏ ⵏ ⵜⴰⵙⵉⵢⵢⴰ ⵏ ⵢⵉⵙⴰⵏ. ⵣⵔⵉ ⴳ ⵜⴰⴳⴰⵏⵜ ⵏ ⵍⴽⴰⵍⵉⴱⵜⵓⵙ ⴰⵔ ⴰⴼⵜⴰⵙ ⵏ ⴰⴳⴰⴷⵉⵔ."
     },
     highlights: {
-        en: ["Souss River", "Eucalyptus Forest", "Beach Ride", "Transport included"],
-        fr: ["Rivière Souss", "Forêt d'Eucalyptus", "Balade sur la plage", "Transport inclus"],
-        ar: ["نهر سوس", "غابة الأوكالبتوس", "ركوب الشاطئ", "النقل مشمول"],
-        zgh: ["ⴰⵙⵉⴼ ⵏ ⵙⵓⵙ", "ⵜⴰⴳⴰⵏⵜ ⵏ ⵍⴽⴰⵍⵉⴱⵜⵓⵙ", "ⵜⴰⵙⵉⵢⵢⴰ ⴳ ⵓⴼⵜⴰⵙ", "ⴰⵙⵎⵓⵜⵜⵉ ⵢⵍⵍⴰ"]
+      en: ["Souss River", "Eucalyptus Forest", "Beach Ride", "Transport included"],
+      fr: ["Rivière Souss", "Forêt d'Eucalyptus", "Balade sur la plage", "Transport inclus"],
+      ar: ["نهر سوس", "غابة الأوكالبتوس", "ركوب الشاطئ", "النقل مشمول"],
+      zgh: ["ⴰⵙⵉⴼ ⵏ ⵙⵓⵙ", "ⵜⴰⴳⴰⵏⵜ ⵏ ⵍⴽⴰⵍⵉⴱⵜⵓⵙ", "ⵜⴰⵙⵉⵢⵢⴰ ⴳ ⵓⴼⵜⴰⵙ", "ⴰⵙⵎⵓⵜⵜⵉ ⵢⵍⵍⴰ"]
     },
     price: "£15 (≈ €18)",
     rating: 4.9,
@@ -115,10 +118,10 @@ export const tours: Tour[] = [
       zgh: "ⵓⵔ ⵜⵜⵄⴷⴷⴰⴱ ⴷ ⵟⴰⴽⵙⵉⵢⴰⵜ. ⴰⵎⵙⵓⴷⴷⵓ ⵏⵏⵖ ⵔⴰⴷ ⴽ ⵉⵎⵏⴰⴳⴳⴰⵔ ⴳ ⵓⵏⴰⴼⴰⴳ ⵏ ⴰⴳⴰⴷⵉⵔ ⴷ ⵉⴰⵡⵉ ⴽ ⵙ ⵓⵙⵏⵙⵓ ⵏⴽ."
     },
     highlights: {
-        en: ["Meet & Greet", "Air-conditioned Vehicle", "Fixed Price", "Professional Driver"],
-        fr: ["Accueil personnalisé", "Véhicule climatisé", "Prix fixe", "Chauffeur professionnel"],
-        ar: ["الاستقبال والترحيب", "مركبة مكيفة", "سعر ثابت", "سائق محترف"],
-        zgh: ["ⴰⵎⵏⴰⴳⴳⴰⵔ", "ⵍⴽⴰⵔ ⵙ ⵓⵙⵎⵉⴹ", "ⴰⵜⵉⴳ ⵉⴱⵉⴷⴷⵏ", "ⴰⵎⵙⵓⴷⴷⵓ ⵉⵃⵕⴼⵏ"]
+      en: ["Meet & Greet", "Air-conditioned Vehicle", "Fixed Price", "Professional Driver"],
+      fr: ["Accueil personnalisé", "Véhicule climatisé", "Prix fixe", "Chauffeur professionnel"],
+      ar: ["الاستقبال والترحيب", "مركبة مكيفة", "سعر ثابت", "سائق محترف"],
+      zgh: ["ⴰⵎⵏⴰⴳⴳⴰⵔ", "ⵍⴽⴰⵔ ⵙ ⵓⵙⵎⵉⴹ", "ⴰⵜⵉⴳ ⵉⴱⵉⴷⴷⵏ", "ⴰⵎⵙⵓⴷⴷⵓ ⵉⵃⵕⴼⵏ"]
     },
     price: "£25 (≈ €30)",
     rating: 5.0,
@@ -146,10 +149,10 @@ export const tours: Tour[] = [
       zgh: "ⵔⵣⴼ ⵉⴳⴷⵉⵢⵏ ⵏ 'ⵜⴰⴱⵓⴳⴰ' ⴳ ⵉⵥⵥⵍⵎⴹ ⵏ ⴰⴳⴰⴷⵉⵔ. ⵥⵕ ⴰⵎⵢⴰⵍⵍⴰ ⴳⵔ ⵉⴳⴷⵉⵢⵏ ⵉⵡⵔⴰⵖⵏ ⴷ ⵡⴰⴳⴰⵔⵓ."
     },
     highlights: {
-        en: ["Taboga Dunes", "Tea with locals", "Ocean Views", "Photo opportunities"],
-        fr: ["Dunes de Taboga", "Thé chez l'habitant", "Vues sur l'océan", "Opportunités photo"],
-        ar: ["كثبان تابوغا", "شاي مع السكان المحليين", "إطلالات على المحيط", "فرص للتصوير"],
-        zgh: ["ⵉⴳⴷⵉⵢⵏ ⵏ ⵜⴰⴱⵓⴳⴰ", "ⴰⵜⴰⵢ ⴷ ⴰⵢⵜ ⵜⵎⴰⵣⵉⵔⵜ", "ⵉⵥⵕⵉ ⵏ ⵡⴰⴳⴰⵔⵓ", "ⵜⵉⵡⵍⴰⴼⵉⵏ"]
+      en: ["Taboga Dunes", "Tea with locals", "Ocean Views", "Photo opportunities"],
+      fr: ["Dunes de Taboga", "Thé chez l'habitant", "Vues sur l'océan", "Opportunités photo"],
+      ar: ["كثبان تابوغا", "شاي مع السكان المحليين", "إطلالات على المحيط", "فرص للتصوير"],
+      zgh: ["ⵉⴳⴷⵉⵢⵏ ⵏ ⵜⴰⴱⵓⴳⴰ", "ⴰⵜⴰⵢ ⴷ ⴰⵢⵜ ⵜⵎⴰⵣⵉⵔⵜ", "ⵉⵥⵕⵉ ⵏ ⵡⴰⴳⴰⵔⵓ", "ⵜⵉⵡⵍⴰⴼⵉⵏ"]
     },
     price: "£25 (≈ €30)",
     rating: 5.0,
@@ -177,10 +180,10 @@ export const tours: Tour[] = [
       zgh: "ⵍⵎⴷ ⵉⵙⵔⴰ ⵏ ⵉⵙⴰⴼⴰⵔⵏ ⴷ ⵜⵡⴰⵍⴰ ⵜⴰⵎⵖⵔⵉⴱⵉⵜ. ⵙⵖ ⵉⵎⵖⴰⵏ ⴳ ⵙⵓⵇ, ⵍⵎⴷ ⴰⴷ ⵜⵙⵏⵡⵜ ⵟⴰⵊⵉⵏ ⵏⵖ ⵙⴽⵙⵓ, ⵜⵛⵛⵜ ⵜ."
     },
     highlights: {
-        en: ["Market Visit", "Cook Traditional Tagine", "Lunch included", "Recipe booklet"],
-        fr: ["Visite du marché", "Cuisiner un Tajine", "Déjeuner inclus", "Livret de recettes"],
-        ar: ["زيارة السوق", "طهي الطاجين التقليدي", "الغداء مشمول", "كتيب الوصفات"],
-        zgh: ["ⵔⵣⴼ ⵙⵓⵇ", "ⵙⵏⵡ ⵟⴰⵊⵉⵏ", "ⵉⵎⴽⵍⵉ ⵢⵍⵍⴰ", "ⴰⴷⵍⵉⵙ ⵏ ⵜⵡⴰⵍⴰ"]
+      en: ["Market Visit", "Cook Traditional Tagine", "Lunch included", "Recipe booklet"],
+      fr: ["Visite du marché", "Cuisiner un Tajine", "Déjeuner inclus", "Livret de recettes"],
+      ar: ["زيارة السوق", "طهي الطاجين التقليدي", "الغداء مشمول", "كتيب الوصفات"],
+      zgh: ["ⵔⵣⴼ ⵙⵓⵇ", "ⵙⵏⵡ ⵟⴰⵊⵉⵏ", "ⵉⵎⴽⵍⵉ ⵢⵍⵍⴰ", "ⴰⴷⵍⵉⵙ ⵏ ⵜⵡⴰⵍⴰ"]
     },
     price: "£35 (≈ €40)",
     rating: 5.0,
@@ -208,10 +211,10 @@ export const tours: Tour[] = [
       zgh: "ⵙⵎⵓⵙⵙ ⴰⴷⵔⵉⵏⴰⵍⵉⵏ ⵏⴽ ⵙ 2 ⵜⵙⵔⴰⴳⵉⵏ ⵏ ⴱⴰⴳⵉ. ⵣⵔⵉ ⴳ ⵉⴷⵡⵡⴰⵕⵏ ⵉⵎⴰⵣⵉⵖⵏ ⴷ ⵉⴳⴷⵉⵢⵏ. ⴱⴰⴳⵉ ⵏⵏⵖ ⴼⵓⵍⴽⵉⵏ."
     },
     highlights: {
-        en: ["Off-road adventure", "Berber villages", "Tea Break", "Safety Gear"],
-        fr: ["Aventure hors-piste", "Villages berbères", "Pause thé", "Équipement de sécurité"],
-        ar: ["مغامرة على الطرق الوعرة", "قرى أمازيغية", "استراحة الشاي", "معدات السلامة"],
-        zgh: ["ⴰⵎⵓⴷⴷⵓ ⴳ ⵉⴱⵔⵉⴷⵏ", "ⵉⴷⵡⵡⴰⵕⵏ ⵉⵎⴰⵣⵉⵖⵏ", "ⴰⵙⵓⵏⴼⵓ ⵏ ⴰⵜⴰⵢ", "ⵉⵀⵉⵢⵢⴰⵏ ⵏ ⵜⵏⴼⵔⵓⵜ"]
+      en: ["Off-road adventure", "Berber villages", "Tea Break", "Safety Gear"],
+      fr: ["Aventure hors-piste", "Villages berbères", "Pause thé", "Équipement de sécurité"],
+      ar: ["مغامرة على الطرق الوعرة", "قرى أمازيغية", "استراحة الشاي", "معدات السلامة"],
+      zgh: ["ⴰⵎⵓⴷⴷⵓ ⴳ ⵉⴱⵔⵉⴷⵏ", "ⵉⴷⵡⵡⴰⵕⵏ ⵉⵎⴰⵣⵉⵖⵏ", "ⴰⵙⵓⵏⴼⵓ ⵏ ⴰⵜⴰⵢ", "ⵉⵀⵉⵢⵢⴰⵏ ⵏ ⵜⵏⴼⵔⵓⵜ"]
     },
     price: "£50 (≈ €60)",
     rating: 5.0,
@@ -239,10 +242,10 @@ export const tours: Tour[] = [
       zgh: "ⵎⵓⴷⴷⵓ ⵖⵔ ⵉⴳⴷⵉⵢⵏ ⵏ ⵜⵉⵎⵍⴰⵍⵉⵏ ⴱⴰⵛ ⴰⴷ ⵜⴳⵓⵢⵜ. ⴳⵓⵢ ⴳ ⵉⴳⴷⵉⵢⵏ ⵖⵔ ⵡⴰⴳⴰⵔⵓ. ⵉⴼⵓⵍⴽⵉ ⵉ ⴽⵓ ⵢⴰⵏ."
     },
     highlights: {
-        en: ["Timlalin Dunes", "Sandboarding Equipment", "Ocean Views", "Sunset Option"],
-        fr: ["Dunes de Timlalin", "Équipement de Sandboarding", "Vues sur l'océan", "Option Coucher de soleil"],
-        ar: ["كثبان تملالين", "معدات التزلج على الرمال", "إطلالات على المحيط", "خيار غروب الشمس"],
-        zgh: ["ⵉⴳⴷⵉⵢⵏ ⵏ ⵜⵉⵎⵍⴰⵍⵉⵏ", "ⵉⵀⵉⵢⵢⴰⵏ ⵏ ⵓⴳⵓⵢ", "ⵉⵥⵕⵉ ⵏ ⵡⴰⴳⴰⵔⵓ", "ⵜⴰⵎⴰⵖⵔⴰ ⵏ ⵜⴰⴼⵓⴽⵜ"]
+      en: ["Timlalin Dunes", "Sandboarding Equipment", "Ocean Views", "Sunset Option"],
+      fr: ["Dunes de Timlalin", "Équipement de Sandboarding", "Vues sur l'océan", "Option Coucher de soleil"],
+      ar: ["كثبان تملالين", "معدات التزلج على الرمال", "إطلالات على المحيط", "خيار غروب الشمس"],
+      zgh: ["ⵉⴳⴷⵉⵢⵏ ⵏ ⵜⵉⵎⵍⴰⵍⵉⵏ", "ⵉⵀⵉⵢⵢⴰⵏ ⵏ ⵓⴳⵓⵢ", "ⵉⵥⵕⵉ ⵏ ⵡⴰⴳⴰⵔⵓ", "ⵜⴰⵎⴰⵖⵔⴰ ⵏ ⵜⴰⴼⵓⴽⵜ"]
     },
     price: "£30 (≈ €35)",
     rating: 5.0,
@@ -270,10 +273,10 @@ export const tours: Tour[] = [
       zgh: "ⵙⵉⴳⴳⵍ ⵜⴰⵎⴰⵣⵉⵔⵜ ⵏ ⴰⴳⴰⴷⵉⵔ ⵙ ⴽⵡⴰⴷ. ⵣⵔⵉ ⴳ ⵜⴰⴳⴰⵏⵉⵏ ⵏ ⵡⴰⵔⴳⴰⵏ ⴷ ⵉⴱⵔⵉⴷⵏ ⵏ ⵓⵥⵕⵓ. ⵜⴰⵔⵎⵉⵜ ⵉⴼⵓⵍⴽⵉⵏ."
     },
     highlights: {
-        en: ["Argan Forest", "Safety Briefing", "Tea with locals", "Hotel Pickup"],
-        fr: ["Forêt d'Argan", "Briefing de sécurité", "Thé chez l'habitant", "Prise en charge hôtel"],
-        ar: ["غابة الأركان", "إحاطة السلامة", "شاي مع السكان المحليين", "نقل الفندق"],
-        zgh: ["ⵜⴰⴳⴰⵏⵜ ⵏ ⵡⴰⵔⴳⴰⵏ", "ⵜⴰⵏⴼⵔⵓⵜ", "ⴰⵜⴰⵢ ⴷ ⴰⵢⵜ ⵜⵎⴰⵣⵉⵔⵜ", "ⴰⵙⵉⵡⴹ ⵏ ⵓⵙⵏⵙⵓ"]
+      en: ["Argan Forest", "Safety Briefing", "Tea with locals", "Hotel Pickup"],
+      fr: ["Forêt d'Argan", "Briefing de sécurité", "Thé chez l'habitant", "Prise en charge hôtel"],
+      ar: ["غابة الأركان", "إحاطة السلامة", "شاي مع السكان المحليين", "نقل الفندق"],
+      zgh: ["ⵜⴰⴳⴰⵏⵜ ⵏ ⵡⴰⵔⴳⴰⵏ", "ⵜⴰⵏⴼⵔⵓⵜ", "ⴰⵜⴰⵢ ⴷ ⴰⵢⵜ ⵜⵎⴰⵣⵉⵔⵜ", "ⴰⵙⵉⵡⴹ ⵏ ⵓⵙⵏⵙⵓ"]
     },
     price: "£25 (≈ €30)",
     rating: 5.0,
@@ -301,10 +304,10 @@ export const tours: Tour[] = [
       zgh: "ⵔⵣⴼ 'ⵎⵕⵕⴰⴽⵛ ⵜⴰⵎⵥⵢⴰⵏⵜ'. ⴰⴳⵓⵎ ⵜⴰⵎⴰ ⵏ ⵉⴳⴰⴷⵉⵔⵏ ⵏ ⵜⵎⴷⵉⵏⵜ, ⵙⵉⴳⴳⵍ ⵉⵙⴰⴳⴳⵏ ⵉⵎⵢⵓⵔⴰⵏⵏ, ⵔⵣⴼ ⵜⵉⵡⵜ."
     },
     highlights: {
-        en: ["City Ramparts", "Medina Souks", "Tiout Oasis", "Lunch included"],
-        fr: ["Remparts de la ville", "Souks de la médina", "Oasis de Tiout", "Déjeuner inclus"],
-        ar: ["أسوار المدينة", "أسواق المدينة القديمة", "واحة تيوت", "الغداء مشمول"],
-        zgh: ["ⵉⴳⴰⴷⵉⵔⵏ ⵏ ⵜⵎⴷⵉⵏⵜ", "ⵉⵙⴰⴳⴳⵏ ⵏ ⵍⵎⴷⵉⵏⵜ", "ⵜⵉⵡⵜ", "ⵉⵎⴽⵍⵉ ⵢⵍⵍⴰ"]
+      en: ["City Ramparts", "Medina Souks", "Tiout Oasis", "Lunch included"],
+      fr: ["Remparts de la ville", "Souks de la médina", "Oasis de Tiout", "Déjeuner inclus"],
+      ar: ["أسوار المدينة", "أسواق المدينة القديمة", "واحة تيوت", "الغداء مشمول"],
+      zgh: ["ⵉⴳⴰⴷⵉⵔⵏ ⵏ ⵜⵎⴷⵉⵏⵜ", "ⵉⵙⴰⴳⴳⵏ ⵏ ⵍⵎⴷⵉⵏⵜ", "ⵜⵉⵡⵜ", "ⵉⵎⴽⵍⵉ ⵢⵍⵍⴰ"]
     },
     price: "£25 (≈ €30)",
     rating: 4.9,
@@ -332,10 +335,10 @@ export const tours: Tour[] = [
       zgh: "ⵎⵓⴷⴷⵓ ⵖⵔ ⵉⴷⵔⴰⵔⵏ ⵏ ⵡⴰⵟⵍⴰⵙ ⴱⴰⵛ ⴰⴷ ⵜⴰⴼⵜ ⵜⴰⵖⵔⴰⵜ ⵏ ⵓⵊⵏⵏⴰ. ⵜⴰⴷⴰⵡⵜ ⵜⴰⵎⵥⵢⴰⵏⵜ ⴰⵔ ⴽ ⵜⵜⴰⵡⵉ ⵖⵔ ⵉⴳⵍⵎⴰⵎⵏ ⵏ ⵡⴰⵎⴰⵏ."
     },
     highlights: {
-        en: ["Atlas Mountains", "Natural Pools", "Cliff Jumping", "Argan Cooperative"],
-        fr: ["Montagnes de l'Atlas", "Piscines naturelles", "Saut de falaise", "Coopérative d'Argan"],
-        ar: ["جبال الأطلس", "حمامات طبيعية", "القفز من الجرف", "تعاونية الأركان"],
-        zgh: ["ⵉⴷⵔⴰⵔⵏ ⵏ ⵡⴰⵟⵍⴰⵙ", "ⵉⴳⵍⵎⴰⵎⵏ ⵏ ⵡⴰⵎⴰⵏ", "ⵓⴳⵓⵢ ⵙⴳ ⵓⵥⵕⵓ", "ⵜⴰⵎⵓⵏⵜ ⵏ ⵡⴰⵔⴳⴰⵏ"]
+      en: ["Atlas Mountains", "Natural Pools", "Cliff Jumping", "Argan Cooperative"],
+      fr: ["Montagnes de l'Atlas", "Piscines naturelles", "Saut de falaise", "Coopérative d'Argan"],
+      ar: ["جبال الأطلس", "حمامات طبيعية", "القفز من الجرف", "تعاونية الأركان"],
+      zgh: ["ⵉⴷⵔⴰⵔⵏ ⵏ ⵡⴰⵟⵍⴰⵙ", "ⵉⴳⵍⵎⴰⵎⵏ ⵏ ⵡⴰⵎⴰⵏ", "ⵓⴳⵓⵢ ⵙⴳ ⵓⵥⵕⵓ", "ⵜⴰⵎⵓⵏⵜ ⵏ ⵡⴰⵔⴳⴰⵏ"]
     },
     price: "£15 (≈ €18)",
     rating: 5.0,
@@ -363,10 +366,10 @@ export const tours: Tour[] = [
       zgh: "ⴽⵛⵎ ⴳ ⵜⵉⵎⵙⵉⵔⵉⵏ ⵏ ⵙⵙⵓⵔⴼ ⵏ 2 ⵜⵙⵔⴰⴳⵉⵏ. ⵉⵀⵉⵢⵢⴰⵏ ⵍⵍⴰⵏ. ⵉⵙⵍⵎⴰⴷⵏ ⵏⵏⵖ ⵔⴰⴷ ⴰⴽ ⵎⵍⵏ ⵎⴰⵏⵎⴽ ⵙ ⴰⵔ ⵜⵙⵓⵔⴼⵜ."
     },
     highlights: {
-        en: ["Professional Instructor", "Equipment included", "Taghazout Beach", "Hotel Pickup"],
-        fr: ["Instructeur professionnel", "Équipement inclus", "Plage de Taghazout", "Prise en charge hôtel"],
-        ar: ["مدرب محترف", "المعدات مشمولة", "شاطئ تغازوت", "نقل الفندق"],
-        zgh: ["ⴰⵙⵍⵎⴰⴷ ⵉⵃⵕⴼⵏ", "ⵉⵀⵉⵢⵢⴰⵏ ⵍⵍⴰⵏ", "ⴰⴼⵜⴰⵙ ⵏ ⵜⴰⵖⴰⵣⵓⵜ", "ⴰⵙⵉⵡⴹ ⵏ ⵓⵙⵏⵙⵓ"]
+      en: ["Professional Instructor", "Equipment included", "Taghazout Beach", "Hotel Pickup"],
+      fr: ["Instructeur professionnel", "Équipement inclus", "Plage de Taghazout", "Prise en charge hôtel"],
+      ar: ["مدرب محترف", "المعدات مشمولة", "شاطئ تغازوت", "نقل الفندق"],
+      zgh: ["ⴰⵙⵍⵎⴰⴷ ⵉⵃⵕⴼⵏ", "ⵉⵀⵉⵢⵢⴰⵏ ⵍⵍⴰⵏ", "ⴰⴼⵜⴰⵙ ⵏ ⵜⴰⵖⴰⵣⵓⵜ", "ⴰⵙⵉⵡⴹ ⵏ ⵓⵙⵏⵙⵓ"]
     },
     price: "£25 (≈ €30)",
     rating: 5.0,
@@ -380,16 +383,16 @@ export const testimonials: Testimonial[] = [
     id: 1,
     name: "Maria Mularcikova",
     text: {
-        en: "Skvelá spoľahlivá agentúra, sprievodca sa úplne prispôsobil našim požiadavkám. Malá Sahara bolo úžasné miesto. Určite odporúčame.",
-        fr: "Excellente agence fiable, le guide s'est complètement adapté à nos exigences. Le petit Sahara était un endroit incroyable. Nous recommandons vivement.",
-        ar: "وكالة ممتازة وموثوقة، المرشد تكيف تمامًا مع متطلباتنا. الصحراء الصغيرة كانت مكانًا رائعًا. نوصي بشدة.",
-        zgh: "ⵜⴰⵙⵏⵓⵔⴰⵢⵜ ⵉⴼⵓⵍⴽⵉⵏ ⴱⴰⵀⵔⴰ, ⴰⵎⵏⴰⵢ ⵉⵙⵙⵓⵎⴳ ⵉⵅⴼ ⵏⵏⵙ ⴷ ⵉⵙⵓⵜⵔⵏ ⵏⵏⵖ. ⵜⴰⵏⵣⵔⵓⴼⵜ ⵜⴰⵎⵥⵢⴰⵏⵜ ⵜⴳⴰ ⴰⴷⵖⴰⵔ ⵉⴼⵓⵍⴽⵉⵏ."
+      en: "Skvelá spoľahlivá agentúra, sprievodca sa úplne prispôsobil našim požiadavkám. Malá Sahara bolo úžasné miesto. Určite odporúčame.",
+      fr: "Excellente agence fiable, le guide s'est complètement adapté à nos exigences. Le petit Sahara était un endroit incroyable. Nous recommandons vivement.",
+      ar: "وكالة ممتازة وموثوقة، المرشد تكيف تمامًا مع متطلباتنا. الصحراء الصغيرة كانت مكانًا رائعًا. نوصي بشدة.",
+      zgh: "ⵜⴰⵙⵏⵓⵔⴰⵢⵜ ⵉⴼⵓⵍⴽⵉⵏ ⴱⴰⵀⵔⴰ, ⴰⵎⵏⴰⵢ ⵉⵙⵙⵓⵎⴳ ⵉⵅⴼ ⵏⵏⵙ ⴷ ⵉⵙⵓⵜⵔⵏ ⵏⵏⵖ. ⵜⴰⵏⵣⵔⵓⴼⵜ ⵜⴰⵎⵥⵢⴰⵏⵜ ⵜⴳⴰ ⴰⴷⵖⴰⵔ ⵉⴼⵓⵍⴽⵉⵏ."
     },
     date: {
-        en: "2 days ago",
-        fr: "il y a 2 jours",
-        ar: "منذ يومين",
-        zgh: "2 ⵡⵓⵙⵙⴰⵏ ⴰⵢⴰ"
+      en: "2 days ago",
+      fr: "il y a 2 jours",
+      ar: "منذ يومين",
+      zgh: "2 ⵡⵓⵙⵙⴰⵏ ⴰⵢⴰ"
     },
     rating: 5,
     avatarSeed: 1
@@ -398,16 +401,16 @@ export const testimonials: Testimonial[] = [
     id: 2,
     name: "Marco Barnaba",
     text: {
-        en: "Beautiful experience with Tazwit tour, Mohamed the driver very helpful, then quad and camels people very kind. 100% recommended.",
-        fr: "Belle expérience avec Tazwit tour, Mohamed le chauffeur très serviable, puis les gens du quad et des chameaux très gentils. Recommandé à 100%.",
-        ar: "تجربة جميلة مع جولة تازويت، محمد السائق كان متعاونًا للغاية، وأشخاص الدراجات الرباعية والجمال طيبون للغاية. موصى به 100٪.",
-        zgh: "ⵜⴰⵔⵎⵉⵜ ⵉⴼⵓⵍⴽⵉⵏ ⴷ ⵜⴰⵣⵡⵉⵜ ⵜⵓⵔ, ⵎⵓⵃⴰⵎⵎⴰⴷ ⴰⵎⵙⵓⴷⴷⵓ ⵉⵄⴰⵡⵏ ⴱⴰⵀⵔⴰ, ⵓⵍⴰ ⵉⵎⴷⴷⵓⴽⴽⴰⵍ ⵏ ⴽⵡⴰⴷ ⴷ ⵉⵍⵖⵎⴰⵏ ⴰⵢⵜ ⵓⵍ ⵉⴼⵓⵍⴽⵉⵏ."
+      en: "Beautiful experience with Tazwit tour, Mohamed the driver very helpful, then quad and camels people very kind. 100% recommended.",
+      fr: "Belle expérience avec Tazwit tour, Mohamed le chauffeur très serviable, puis les gens du quad et des chameaux très gentils. Recommandé à 100%.",
+      ar: "تجربة جميلة مع جولة تازويت، محمد السائق كان متعاونًا للغاية، وأشخاص الدراجات الرباعية والجمال طيبون للغاية. موصى به 100٪.",
+      zgh: "ⵜⴰⵔⵎⵉⵜ ⵉⴼⵓⵍⴽⵉⵏ ⴷ ⵜⴰⵣⵡⵉⵜ ⵜⵓⵔ, ⵎⵓⵃⴰⵎⵎⴰⴷ ⴰⵎⵙⵓⴷⴷⵓ ⵉⵄⴰⵡⵏ ⴱⴰⵀⵔⴰ, ⵓⵍⴰ ⵉⵎⴷⴷⵓⴽⴽⴰⵍ ⵏ ⴽⵡⴰⴷ ⴷ ⵉⵍⵖⵎⴰⵏ ⴰⵢⵜ ⵓⵍ ⵉⴼⵓⵍⴽⵉⵏ."
     },
     date: {
-        en: "4 days ago",
-        fr: "il y a 4 jours",
-        ar: "منذ 4 أيام",
-        zgh: "4 ⵡⵓⵙⵙⴰⵏ ⴰⵢⴰ"
+      en: "4 days ago",
+      fr: "il y a 4 jours",
+      ar: "منذ 4 أيام",
+      zgh: "4 ⵡⵓⵙⵙⴰⵏ ⴰⵢⴰ"
     },
     rating: 5,
     avatarSeed: 2
@@ -416,16 +419,16 @@ export const testimonials: Testimonial[] = [
     id: 3,
     name: "Vicki Smith",
     text: {
-        en: "Arrived in Agadir last night booked in for the traditional Hamman through Tazwit tours and it was amazing the ladies were fantastic.",
-        fr: "Arrivé à Agadir hier soir, réservé pour le hammam traditionnel via Tazwit tours et c'était incroyable, les dames étaient fantastiques.",
-        ar: "وصلنا إلى أكادير الليلة الماضية وحجزنا للحمام التقليدي عبر جولات تازويت وكان رائعًا، السيدات كن رائعات.",
-        zgh: "ⵏⵍⴽⵎ ⴰⴳⴰⴷⵉⵔ ⵉⴹⴳⴰⵎ, ⵏⵃⵊⵣ ⵃⵎⵎⴰⵎ ⴰⵎⵢⵓⵔⴰⵏ ⴷ ⵜⴰⵣⵡⵉⵜ ⵜⵓⵔ ⵉⴳⴰ ⴰⵖⵓⴷⴰⵏ, ⵜⵉⵎⵖⴰⵔⵉⵏ ⴼⵓⵍⴽⵉⵏⵜ."
+      en: "Arrived in Agadir last night booked in for the traditional Hamman through Tazwit tours and it was amazing the ladies were fantastic.",
+      fr: "Arrivé à Agadir hier soir, réservé pour le hammam traditionnel via Tazwit tours et c'était incroyable, les dames étaient fantastiques.",
+      ar: "وصلنا إلى أكادير الليلة الماضية وحجزنا للحمام التقليدي عبر جولات تازويت وكان رائعًا، السيدات كن رائعات.",
+      zgh: "ⵏⵍⴽⵎ ⴰⴳⴰⴷⵉⵔ ⵉⴹⴳⴰⵎ, ⵏⵃⵊⵣ ⵃⵎⵎⴰⵎ ⴰⵎⵢⵓⵔⴰⵏ ⴷ ⵜⴰⵣⵡⵉⵜ ⵜⵓⵔ ⵉⴳⴰ ⴰⵖⵓⴷⴰⵏ, ⵜⵉⵎⵖⴰⵔⵉⵏ ⴼⵓⵍⴽⵉⵏⵜ."
     },
     date: {
-        en: "1 week ago",
-        fr: "il y a 1 semaine",
-        ar: "منذ أسبوع",
-        zgh: "1 ⵉⵎⴰⵍⴰⵙⵙ ⴰⵢⴰ"
+      en: "1 week ago",
+      fr: "il y a 1 semaine",
+      ar: "منذ أسبوع",
+      zgh: "1 ⵉⵎⴰⵍⴰⵙⵙ ⴰⵢⴰ"
     },
     rating: 5,
     avatarSeed: 3
@@ -434,16 +437,16 @@ export const testimonials: Testimonial[] = [
     id: 4,
     name: "Paul Maxwell",
     text: {
-        en: "Absolutely brilliant trip to Marrakesh. Luxury air conditioned coach driven so well. Our guide Akram was professional and informative.",
-        fr: "Voyage absolument génial à Marrakech. Autocar de luxe climatisé très bien conduit. Notre guide Akram était professionnel et instructif.",
-        ar: "رحلة رائعة للغاية إلى مراكش. حافلة فاخرة مكيفة القيادة بشكل جيد للغاية. كان دليلنا أكرم محترفًا وغنيًا بالمعلومات.",
-        zgh: "ⴰⵎⵓⴷⴷⵓ ⵉⴼⵓⵍⴽⵉⵏ ⴱⴰⵀⵔⴰ ⵖⵔ ⵎⵕⵕⴰⴽⵛ. ⵍⴽⴰⵔ ⵉⴼⵓⵍⴽⵉ ⵙ ⵓⵙⵎⵉⴹ. ⴰⴽⵔⴰⵎ ⴰⵎⵏⴰⵢ ⵏⵏⵖ ⵉⴳⴰ ⴰⵏⵍⵎⴰⴷ."
+      en: "Absolutely brilliant trip to Marrakesh. Luxury air conditioned coach driven so well. Our guide Akram was professional and informative.",
+      fr: "Voyage absolument génial à Marrakech. Autocar de luxe climatisé très bien conduit. Notre guide Akram était professionnel et instructif.",
+      ar: "رحلة رائعة للغاية إلى مراكش. حافلة فاخرة مكيفة القيادة بشكل جيد للغاية. كان دليلنا أكرم محترفًا وغنيًا بالمعلومات.",
+      zgh: "ⴰⵎⵓⴷⴷⵓ ⵉⴼⵓⵍⴽⵉⵏ ⴱⴰⵀⵔⴰ ⵖⵔ ⵎⵕⵕⴰⴽⵛ. ⵍⴽⴰⵔ ⵉⴼⵓⵍⴽⵉ ⵙ ⵓⵙⵎⵉⴹ. ⴰⴽⵔⴰⵎ ⴰⵎⵏⴰⵢ ⵏⵏⵖ ⵉⴳⴰ ⴰⵏⵍⵎⴰⴷ."
     },
     date: {
-        en: "3 weeks ago",
-        fr: "il y a 3 semaines",
-        ar: "منذ 3 أسابيع",
-        zgh: "3 ⵉⵎⴰⵍⴰⵙⵙ ⴰⵢⴰ"
+      en: "3 weeks ago",
+      fr: "il y a 3 semaines",
+      ar: "منذ 3 أسابيع",
+      zgh: "3 ⵉⵎⴰⵍⴰⵙⵙ ⴰⵢⴰ"
     },
     rating: 5,
     avatarSeed: 4
