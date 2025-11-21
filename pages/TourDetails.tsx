@@ -2,7 +2,7 @@
 import React, { useEffect } from 'react';
 import { useLanguage } from '../LanguageContext';
 import { useRouter } from '../components/Router';
-import { tours } from '../data';
+import { tours, galleryPlaceholder1, galleryPlaceholder2, galleryPlaceholder3, galleryPlaceholder4 } from '../data';
 import { MapPin, Clock, Star, Check, Car, User, ArrowRight, Calendar } from 'lucide-react';
 
 const TourDetails: React.FC = () => {
@@ -114,10 +114,10 @@ const TourDetails: React.FC = () => {
                   <div className="bg-white p-8 rounded-[2rem] shadow-sm border border-slate-100">
                      <h3 className="text-xl font-serif font-bold text-emerald-900 mb-6">Gallery</h3>
                      <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                        {[1, 2, 3, 4].map((i) => (
+                        {(tour.gallery || [galleryPlaceholder1, galleryPlaceholder2, galleryPlaceholder3, galleryPlaceholder4]).map((imgSrc, index) => (
                            <img
-                              key={i}
-                              src={`https://picsum.photos/400/300?random=${tour.imageSeed + i}`}
+                              key={index}
+                              src={imgSrc}
                               alt="Gallery"
                               className="w-full h-32 object-cover rounded-xl hover:opacity-90 transition-opacity cursor-pointer"
                            />

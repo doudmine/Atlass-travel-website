@@ -18,6 +18,10 @@ export const aboutGuideImage = "/images/about-guide.svg";
 export const aboutTeaImage = "/images/about-tea.svg";
 export const aboutSignatureImage = "/images/about-signature.svg";
 export const bookHeroImage = "/images/book-hero.svg";
+export const galleryPlaceholder1 = "/images/gallery-1.svg";
+export const galleryPlaceholder2 = "/images/gallery-2.svg";
+export const galleryPlaceholder3 = "/images/gallery-3.svg";
+export const galleryPlaceholder4 = "/images/gallery-4.svg";
 
 export const tours: Tour[] = [
   {

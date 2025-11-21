@@ -24,6 +24,7 @@ export interface Tour {
   rating: number;
   imageSeed: number;
   image?: string;
+  gallery?: string[];
   category: 'Agadir' | 'Taghazout' | 'Transfer' | 'Excursion';
 }
 
