@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tazwit Tours - Agadir & Taghazout</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;700&family=Noto+Sans+Tifinagh&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Poppins', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+            arabic: ['Cairo', 'sans-serif'],
+            tifinagh: ['Noto Sans Tifinagh', 'sans-serif'],
+          },
+          colors: {
+            emerald: {
+              900: '#064e3b',
+              800: '#065f46',
+              600: '#059669',
+              50: '#ecfdf5',
+            },
+            sand: {
+              50: '#fdfcf8',
+              100: '#f5f5f0',
+              200: '#e6e6e0',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Default font stack */
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fdfcf8;
+    }
+
+    /* Arabic font stack override when dir="rtl" */
+    html[dir="rtl"] body {
+      font-family: 'Cairo', sans-serif;
+    }
+
+    /* Tamazight font stack override */
+    html[lang="zgh"] body,
+    html[lang="zgh"] h1,
+    html[lang="zgh"] h2,
+    html[lang="zgh"] h3,
+    html[lang="zgh"] h4,
+    html[lang="zgh"] h5,
+    html[lang="zgh"] h6 {
+      font-family: 'Noto Sans Tifinagh', sans-serif;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-family: 'Playfair Display', serif;
+    }
+
+    html[dir="rtl"] h1,
+    html[dir="rtl"] h2,
+    html[dir="rtl"] h3,
+    html[dir="rtl"] h4,
+    html[dir="rtl"] h5,
+    html[dir="rtl"] h6 {
+      font-family: 'Cairo', sans-serif;
+      font-weight: 700;
+    }
+
+    /* Smooth scrolling */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0"
+  }
+}
+</script>
+</head>
+
+<body class="bg-sand-50 text-slate-900 antialiased selection:bg-emerald-200 selection:text-emerald-900">
+  <div id="root">hello</div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
