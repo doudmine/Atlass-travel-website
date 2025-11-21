@@ -9,6 +9,10 @@ export const taghazoutHeroImage = "/images/taghazout-hero.svg";
 export const taghazoutAnchorImage = "/images/taghazout-anchor.svg";
 export const taghazoutBoatsImage = "/images/taghazout-boats.svg";
 export const taghazoutSurfImage = "/images/taghazout-surf.svg";
+export const toursHeroImage = "/images/tours-hero.svg";
+export const toursDesertImage = "/images/tours-desert.svg";
+export const toursCultureImage = "/images/tours-culture.svg";
+export const toursNatureImage = "/images/tours-nature.svg";
 
 export const tours: Tour[] = [
   {
