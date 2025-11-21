@@ -64,6 +64,7 @@ export const tours: Tour[] = [
     price: "£30 (≈ €35)",
     rating: 5.0,
     imageSeed: 102,
+    image: "/images/small-desert.svg",
     category: 'Excursion'
   },
   {
@@ -95,6 +96,7 @@ export const tours: Tour[] = [
     price: "£15 (≈ €18)",
     rating: 4.9,
     imageSeed: 103,
+    image: "/images/horse-riding.svg",
     category: 'Agadir'
   },
   {
@@ -126,6 +128,7 @@ export const tours: Tour[] = [
     price: "£25 (≈ €30)",
     rating: 5.0,
     imageSeed: 104,
+    image: "/images/airport-transfer.svg",
     category: 'Transfer'
   },
   {
@@ -157,6 +160,7 @@ export const tours: Tour[] = [
     price: "£25 (≈ €30)",
     rating: 5.0,
     imageSeed: 105,
+    image: "/images/sahara-dunes.svg",
     category: 'Excursion'
   },
   {
@@ -188,6 +192,7 @@ export const tours: Tour[] = [
     price: "£35 (≈ €40)",
     rating: 5.0,
     imageSeed: 106,
+    image: "/images/cooking-class.svg",
     category: 'Taghazout'
   },
   {
@@ -219,6 +224,7 @@ export const tours: Tour[] = [
     price: "£50 (≈ €60)",
     rating: 5.0,
     imageSeed: 107,
+    image: "/images/buggy-tour.svg",
     category: 'Agadir'
   },
   {
@@ -250,6 +256,7 @@ export const tours: Tour[] = [
     price: "£30 (≈ €35)",
     rating: 5.0,
     imageSeed: 113,
+    image: "/images/sandboarding.svg",
     category: 'Taghazout'
   },
   {
@@ -281,6 +288,7 @@ export const tours: Tour[] = [
     price: "£25 (≈ €30)",
     rating: 5.0,
     imageSeed: 109,
+    image: "/images/quad-bike.svg",
     category: 'Agadir'
   },
   {
@@ -312,6 +320,7 @@ export const tours: Tour[] = [
     price: "£25 (≈ €30)",
     rating: 4.9,
     imageSeed: 110,
+    image: "/images/taroudant.svg",
     category: 'Excursion'
   },
   {
@@ -343,6 +352,7 @@ export const tours: Tour[] = [
     price: "£15 (≈ €18)",
     rating: 5.0,
     imageSeed: 111,
+    image: "/images/paradise-valley.svg",
     category: 'Excursion'
   },
   {
@@ -374,6 +384,7 @@ export const tours: Tour[] = [
     price: "£25 (≈ €30)",
     rating: 5.0,
     imageSeed: 114,
+    image: "/images/surf-lesson.svg",
     category: 'Taghazout'
   }
 ];
