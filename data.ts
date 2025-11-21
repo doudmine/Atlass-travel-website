@@ -1,6 +1,10 @@
 import { Tour, Testimonial } from './types';
 
 export const heroImage = "/images/hero.svg"; // Placeholder, user should replace this file
+export const agadirHeroImage = "/images/agadir-hero.svg";
+export const agadirMarinaImage = "/images/agadir-marina.svg";
+export const agadirSoukImage = "/images/agadir-souk-thumb.svg";
+export const agadirKasbahImage = "/images/agadir-kasbah.svg";
 
 export const tours: Tour[] = [
   {
