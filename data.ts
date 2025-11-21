@@ -5,6 +5,10 @@ export const agadirHeroImage = "/images/agadir-hero.svg";
 export const agadirMarinaImage = "/images/agadir-marina.svg";
 export const agadirSoukImage = "/images/agadir-souk-thumb.svg";
 export const agadirKasbahImage = "/images/agadir-kasbah.svg";
+export const taghazoutHeroImage = "/images/taghazout-hero.svg";
+export const taghazoutAnchorImage = "/images/taghazout-anchor.svg";
+export const taghazoutBoatsImage = "/images/taghazout-boats.svg";
+export const taghazoutSurfImage = "/images/taghazout-surf.svg";
 
 export const tours: Tour[] = [
   {
