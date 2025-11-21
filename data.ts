@@ -13,6 +13,10 @@ export const toursHeroImage = "/images/tours-hero.svg";
 export const toursDesertImage = "/images/tours-desert.svg";
 export const toursCultureImage = "/images/tours-culture.svg";
 export const toursNatureImage = "/images/tours-nature.svg";
+export const aboutHeroImage = "/images/about-hero.svg";
+export const aboutGuideImage = "/images/about-guide.svg";
+export const aboutTeaImage = "/images/about-tea.svg";
+export const aboutSignatureImage = "/images/about-signature.svg";
 
 export const tours: Tour[] = [
   {
