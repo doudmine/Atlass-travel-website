@@ -17,6 +17,7 @@ export const aboutHeroImage = "/images/about-hero.svg";
 export const aboutGuideImage = "/images/about-guide.svg";
 export const aboutTeaImage = "/images/about-tea.svg";
 export const aboutSignatureImage = "/images/about-signature.svg";
+export const bookHeroImage = "/images/book-hero.svg";
 
 export const tours: Tour[] = [
   {
