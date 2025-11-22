@@ -48,7 +48,7 @@ const About: React.FC = () => {
                 {t.aboutPage.introText}
               </p>
               <div className="pt-4">
-                <img src={aboutSignatureImage} alt="Signature" className="h-12 opacity-40" />
+                <img src={aboutSignatureImage} alt="Signature" className="h-12" />
                 <span className="text-sm font-bold text-emerald-900 uppercase tracking-widest mt-2 block">{t.aboutPage.founderRole}</span>
               </div>
             </div>

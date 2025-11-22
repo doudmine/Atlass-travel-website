@@ -16,12 +16,12 @@ export const toursNatureImage = "/images/tours-nature.jpg";
 export const aboutHeroImage = "/images/about-hero.jpg";
 export const aboutGuideImage = "/images/about-guide.jpg";
 export const aboutTeaImage = "/images/about-inside.jpg";
-export const aboutSignatureImage = "/images/about-founder.jpg";
+export const aboutSignatureImage = "/images/about-founder.png";
 export const bookHeroImage = "/images/book-hero.jpg";
-export const galleryPlaceholder1 = "/images/gallery-1.svg";
-export const galleryPlaceholder2 = "/images/gallery-2.svg";
-export const galleryPlaceholder3 = "/images/gallery-3.svg";
-export const galleryPlaceholder4 = "/images/gallery-4.svg";
+export const galleryPlaceholder1 = "/images/agadir-city-tour.jpg";
+export const galleryPlaceholder2 = "/images/agadir-tour-.jpg";
+export const galleryPlaceholder3 = "/images/Agadir-mosque.jpg";
+export const galleryPlaceholder4 = "/images/agadir-city-tour-discovery.jpg";
 
 export const tours: Tour[] = [
   {
