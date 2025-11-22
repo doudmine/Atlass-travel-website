@@ -1,6 +1,6 @@
 import { Tour, Testimonial } from './types';
 
-export const heroImage = "/images/hero.jpeg"; // Placeholder, user should replace this file
+export const heroImage = "/images/hero.jpg"; // Placeholder, user should replace this file
 export const agadirHeroImage = "/images/agadir-hero.jpg";
 export const agadirMarinaImage = "/images/agadir-marina.jpg";
 export const agadirSoukImage = "/images/agadir-souk-thumb.jpg";
