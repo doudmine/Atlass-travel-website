@@ -23,8 +23,7 @@ const Hero: React.FC = () => {
                     alt="Agadir Coastline"
                     className="w-full h-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/60"></div>
-            </div>
+                <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/40 to-black/70"></div>            </div>
 
             {/* Main Content */}
             <div className="relative z-10 container mx-auto px-4 text-center mt-20">
