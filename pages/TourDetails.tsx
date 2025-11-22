@@ -1,13 +1,14 @@
 
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useLanguage } from '../LanguageContext';
 import { useRouter } from '../components/Router';
 import { tours, galleryPlaceholder1, galleryPlaceholder2, galleryPlaceholder3, galleryPlaceholder4 } from '../data';
-import { MapPin, Clock, Star, Check, Car, User, ArrowRight, Calendar } from 'lucide-react';
+import { MapPin, Clock, Star, Check, Car, User, ArrowRight, Calendar, X } from 'lucide-react';
 
 const TourDetails: React.FC = () => {
    const { t, language } = useLanguage();
    const { params, navigate } = useRouter();
+   const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
    // Find the tour based on the ID passed in params
    const tour = tours.find(t => t.id === params.id);
@@ -119,7 +120,8 @@ const TourDetails: React.FC = () => {
                               key={index}
                               src={imgSrc}
                               alt="Gallery"
-                              className="w-full h-32 object-cover rounded-xl hover:opacity-90 transition-opacity cursor-pointer"
+                              onClick={() => setSelectedImage(imgSrc)}
+                              className="w-full h-32 object-cover rounded-xl hover:opacity-90 hover:scale-105 transition-all cursor-pointer"
                            />
                         ))}
                      </div>
@@ -164,6 +166,27 @@ const TourDetails: React.FC = () => {
 
             </div>
          </div>
+
+         {/* Image Popup Modal */}
+         {selectedImage && (
+            <div
+               className="fixed inset-0 bg-black/90 z-50 flex items-center justify-center p-4 animate-fade-in"
+               onClick={() => setSelectedImage(null)}
+            >
+               <button
+                  className="absolute top-4 right-4 bg-white/10 hover:bg-white/20 text-white p-2 rounded-full transition-colors"
+                  onClick={() => setSelectedImage(null)}
+               >
+                  <X size={24} />
+               </button>
+               <img
+                  src={selectedImage}
+                  alt="Gallery popup"
+                  className="max-w-full max-h-[90vh] object-contain rounded-lg shadow-2xl"
+                  onClick={(e) => e.stopPropagation()}
+               />
+            </div>
+         )}
       </div>
    );
 };
