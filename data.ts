@@ -1,14 +1,14 @@
 import { Tour, Testimonial } from './types';
 
 export const heroImage = "/images/hero.jpeg"; // Placeholder, user should replace this file
-export const agadirHeroImage = "/images/agadir-hero.svg";
-export const agadirMarinaImage = "/images/agadir-marina.svg";
-export const agadirSoukImage = "/images/agadir-souk-thumb.svg";
-export const agadirKasbahImage = "/images/agadir-kasbah.svg";
-export const taghazoutHeroImage = "/images/taghazout-hero.svg";
-export const taghazoutAnchorImage = "/images/taghazout-anchor.svg";
-export const taghazoutBoatsImage = "/images/taghazout-boats.svg";
-export const taghazoutSurfImage = "/images/taghazout-surf.svg";
+export const agadirHeroImage = "/images/agadir-hero.jpg";
+export const agadirMarinaImage = "/images/agadir-marina.jpg";
+export const agadirSoukImage = "/images/agadir-souk-thumb.jpg";
+export const agadirKasbahImage = "/images/agadir-kasbah.jpg";
+export const taghazoutHeroImage = "/images/taghazout-hero.jpg";
+export const taghazoutAnchorImage = "/images/taghazout-anchor.jpg";
+export const taghazoutBoatsImage = "/images/taghazout-boats.jpg";
+export const taghazoutSurfImage = "/images/taghazout-surf.jpg";
 export const toursHeroImage = "/images/tours-hero.svg";
 export const toursDesertImage = "/images/tours-desert.svg";
 export const toursCultureImage = "/images/tours-culture.svg";
@@ -53,7 +53,7 @@ export const tours: Tour[] = [
     price: "£10 (≈ €12)",
     rating: 5.0,
     imageSeed: 101,
-    image: "/images/souk.svg",
+    image: "/images/souk.jpg",
     category: 'Agadir'
   },
   {
@@ -85,7 +85,7 @@ export const tours: Tour[] = [
     price: "£30 (≈ €35)",
     rating: 5.0,
     imageSeed: 102,
-    image: "/images/small-desert.svg",
+    image: "/images/small-desert.jpeg",
     category: 'Excursion'
   },
   {
@@ -117,7 +117,7 @@ export const tours: Tour[] = [
     price: "£15 (≈ €18)",
     rating: 4.9,
     imageSeed: 103,
-    image: "/images/horse-riding.svg",
+    image: "/images/horse-riding.jpg",
     category: 'Agadir'
   },
   {
@@ -149,7 +149,7 @@ export const tours: Tour[] = [
     price: "£25 (≈ €30)",
     rating: 5.0,
     imageSeed: 104,
-    image: "/images/airport-transfer.svg",
+    image: "/images/airport-transfer.jpg",
     category: 'Transfer'
   },
   {
@@ -181,7 +181,7 @@ export const tours: Tour[] = [
     price: "£25 (≈ €30)",
     rating: 5.0,
     imageSeed: 105,
-    image: "/images/sahara-dunes.svg",
+    image: "/images/sahara-dunes.jpg",
     category: 'Excursion'
   },
   {
@@ -213,7 +213,7 @@ export const tours: Tour[] = [
     price: "£35 (≈ €40)",
     rating: 5.0,
     imageSeed: 106,
-    image: "/images/cooking-class.svg",
+    image: "/images/cooking-class.jpg",
     category: 'Taghazout'
   },
   {
@@ -245,7 +245,7 @@ export const tours: Tour[] = [
     price: "£50 (≈ €60)",
     rating: 5.0,
     imageSeed: 107,
-    image: "/images/buggy-tour.svg",
+    image: "/images/buggy-tour.jpg",
     category: 'Agadir'
   },
   {
@@ -277,7 +277,7 @@ export const tours: Tour[] = [
     price: "£30 (≈ €35)",
     rating: 5.0,
     imageSeed: 113,
-    image: "/images/sandboarding.svg",
+    image: "/images/sandboarding.jpg",
     category: 'Taghazout'
   },
   {
@@ -309,7 +309,7 @@ export const tours: Tour[] = [
     price: "£25 (≈ €30)",
     rating: 5.0,
     imageSeed: 109,
-    image: "/images/quad-bike.svg",
+    image: "/images/quad-bike.jpg",
     category: 'Agadir'
   },
   {
@@ -341,7 +341,7 @@ export const tours: Tour[] = [
     price: "£25 (≈ €30)",
     rating: 4.9,
     imageSeed: 110,
-    image: "/images/taroudant.svg",
+    image: "/images/taroudant.jpg",
     category: 'Excursion'
   },
   {
@@ -373,7 +373,7 @@ export const tours: Tour[] = [
     price: "£15 (≈ €18)",
     rating: 5.0,
     imageSeed: 111,
-    image: "/images/paradise-valley.svg",
+    image: "/images/paradise-valley.jpg",
     category: 'Excursion'
   },
   {
@@ -405,7 +405,7 @@ export const tours: Tour[] = [
     price: "£25 (≈ €30)",
     rating: 5.0,
     imageSeed: 114,
-    image: "/images/surf-lesson.svg",
+    image: "/images/surf-lesson.jpg",
     category: 'Taghazout'
   }
 ];
