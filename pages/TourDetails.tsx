@@ -111,7 +111,7 @@ const TourDetails: React.FC = () => {
                   </div>
 
                   {/* Mini Gallery */}
-                  <div className="hidden bg-white p-8 rounded-[2rem] shadow-sm border border-slate-100">
+                  <div className="bg-white p-8 rounded-[2rem] shadow-sm border border-slate-100">
                      <h3 className="text-xl font-serif font-bold text-emerald-900 mb-6">Gallery</h3>
                      <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                         {(tour.gallery || [galleryPlaceholder1, galleryPlaceholder2, galleryPlaceholder3, galleryPlaceholder4]).map((imgSrc, index) => (
