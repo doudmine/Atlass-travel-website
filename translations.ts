@@ -141,7 +141,7 @@ export const translations = {
       linkContact: 'Contact',
       privacy: 'Privacy Policy',
       terms: 'Terms & Conditions',
-      rights: 'All Rights Reserved.',
+      rights: 'All Rights Reserved. Developed by Driss OUDMINE',
     }
   },
   fr: {
