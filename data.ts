@@ -435,8 +435,8 @@ export const testimonials: Testimonial[] = [
     text: {
       en: "Beautiful experience with Atlass tour, Mohamed the driver very helpful, then quad and camels people very kind. 100% recommended.",
       fr: "Belle expérience avec Atlass tour, Mohamed le chauffeur très serviable, puis les gens du quad et des chameaux très gentils. Recommandé à 100%.",
-      ar: "تجربة جميلة مع جولة تازويت، محمد السائق كان متعاونًا للغاية، وأشخاص الدراجات الرباعية والجمال طيبون للغاية. موصى به 100٪.",
-      zgh: "ⵜⴰⵔⵎⵉⵜ ⵉⴼⵓⵍⴽⵉⵏ ⴷ ⵜⴰⵣⵡⵉⵜ ⵜⵓⵔ, ⵎⵓⵃⴰⵎⵎⴰⴷ ⴰⵎⵙⵓⴷⴷⵓ ⵉⵄⴰⵡⵏ ⴱⴰⵀⵔⴰ, ⵓⵍⴰ ⵉⵎⴷⴷⵓⴽⴽⴰⵍ ⵏ ⴽⵡⴰⴷ ⴷ ⵉⵍⵖⵎⴰⵏ ⴰⵢⵜ ⵓⵍ ⵉⴼⵓⵍⴽⵉⵏ."
+      ar: "تجربة جميلة مع جولة أطلس، محمد السائق كان متعاونًا للغاية، وأشخاص الدراجات الرباعية والجمال طيبون للغاية. موصى به 100٪.",
+      zgh: "ⵜⴰⵔⵎⵉⵜ ⵉⴼⵓⵍⴽⵉⵏ ⴷ ⴰⵜⵍⴰⵙ ⵜⵓⵔ, ⵎⵓⵃⴰⵎⵎⴰⴷ ⴰⵎⵙⵓⴷⴷⵓ ⵉⵄⴰⵡⵏ ⴱⴰⵀⵔⴰ, ⵓⵍⴰ ⵉⵎⴷⴷⵓⴽⴽⴰⵍ ⵏ ⴽⵡⴰⴷ ⴷ ⵉⵍⵖⵎⴰⵏ ⴰⵢⵜ ⵓⵍ ⵉⴼⵓⵍⴽⵉⵏ."
     },
     date: {
       en: "4 days ago",
@@ -453,8 +453,8 @@ export const testimonials: Testimonial[] = [
     text: {
       en: "Arrived in Agadir last night booked in for the traditional Hamman through Atlass tours and it was amazing the ladies were fantastic.",
       fr: "Arrivé à Agadir hier soir, réservé pour le hammam traditionnel via Atlass tours et c'était incroyable, les dames étaient fantastiques.",
-      ar: "وصلنا إلى أكادير الليلة الماضية وحجزنا للحمام التقليدي عبر جولات تازويت وكان رائعًا، السيدات كن رائعات.",
-      zgh: "ⵏⵍⴽⵎ ⴰⴳⴰⴷⵉⵔ ⵉⴹⴳⴰⵎ, ⵏⵃⵊⵣ ⵃⵎⵎⴰⵎ ⴰⵎⵢⵓⵔⴰⵏ ⴷ ⵜⴰⵣⵡⵉⵜ ⵜⵓⵔ ⵉⴳⴰ ⴰⵖⵓⴷⴰⵏ, ⵜⵉⵎⵖⴰⵔⵉⵏ ⴼⵓⵍⴽⵉⵏⵜ."
+      ar: "وصلنا إلى أكادير الليلة الماضية وحجزنا للحمام التقليدي عبر جولات أطلس وكان رائعًا، السيدات كن رائعات.",
+      zgh: "ⵏⵍⴽⵎ ⴰⴳⴰⴷⵉⵔ ⵉⴹⴳⴰⵎ, ⵏⵃⵊⵣ ⵃⵎⵎⴰⵎ ⴰⵎⵢⵓⵔⴰⵏ ⴷ ⴰⵜⵍⴰⵙ ⵜⵓⵔ ⵉⴳⴰ ⴰⵖⵓⴷⴰⵏ, ⵜⵉⵎⵖⴰⵔⵉⵏ ⴼⵓⵍⴽⵉⵏⵜ."
     },
     date: {
       en: "1 week ago",
