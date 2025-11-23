@@ -15,7 +15,7 @@ const Footer: React.FC = () => {
           {/* Brand & Newsletter */}
           <div className="lg:col-span-5 space-y-8">
             <a href="#" className="text-3xl font-serif italic font-bold text-white inline-block mb-4">
-              Tazwit<span className="text-emerald-400">.</span>
+              Atlass<span className="text-emerald-400">.</span>
             </a>
             <p className="text-emerald-200/80 text-lg font-light leading-relaxed max-w-md">
               {t.footer.description}
@@ -63,7 +63,7 @@ const Footer: React.FC = () => {
               <ul className="space-y-4 text-emerald-200/80 font-light">
                 <li>Agadir, Morocco</li>
                 <li><a href="tel:+212670808684" className="hover:text-white block" dir="ltr">+212 670 80 8684</a></li>
-                <li><a href="mailto:contact@tazwittour.com" className="hover:text-white block">contact@tazwittour.com</a></li>
+                <li><a href="mailto:contact@Atlasstour.com" className="hover:text-white block">contact@Atlasstour.com</a></li>
                 <li className="flex gap-4 pt-4">
                   <a href="#" className="hover:text-white transition-colors"><Facebook size={20} /></a>
                   <a href="#" className="hover:text-white transition-colors"><Instagram size={20} /></a>
@@ -75,7 +75,7 @@ const Footer: React.FC = () => {
         </div>
 
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-emerald-400/60 font-medium">
-          <p>© {new Date().getFullYear()} Tazwit Tours. {t.footer.rights}</p>
+          <p>© {new Date().getFullYear()} Atlass Tours. {t.footer.rights}</p>
           <div className="flex gap-8">
             <a href="#" className="hover:text-emerald-200 transition-colors">{t.footer.privacy}</a>
             <a href="#" className="hover:text-emerald-200 transition-colors">{t.footer.terms}</a>

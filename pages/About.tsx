@@ -27,7 +27,7 @@ const About: React.FC = () => {
         <div className="absolute inset-0 flex items-center justify-center text-center px-4">
           <div className="animate-fade-in-up max-w-4xl">
             <span className="inline-block py-1 px-3 rounded-full bg-white/20 backdrop-blur-md border border-white/30 text-white text-xs font-bold uppercase tracking-widest mb-4">
-              Tazwit Tours
+              Atlass Tours
             </span>
             <h1 className="text-5xl md:text-7xl font-serif font-bold text-white mb-6 leading-tight">
               {t.aboutPage.subtitle}

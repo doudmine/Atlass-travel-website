@@ -59,11 +59,11 @@ export const translations = {
     },
     aboutPage: {
       subtitle: "Our Journey & Passion",
-      introTitle: "Welcome to Tazwit Tours",
-      introText: "Tazwit Tours was born from a deep love for Agadir and its surrounding wonders. We started as a small group of local guides passionate about sharing the hidden gems of the Souss region. Today, we are proud to be a leading agency known for authenticity, warmth, and unforgettable storytelling. We don't just show you places; we connect you with the soul of Morocco.",
-      founderRole: "Founder, Tazwit Tours",
+      introTitle: "Welcome to Atlass Tours",
+      introText: "Atlass Tours was born from a deep love for Agadir and its surrounding wonders. We started as a small group of local guides passionate about sharing the hidden gems of the Souss region. Today, we are proud to be a leading agency known for authenticity, warmth, and unforgettable storytelling. We don't just show you places; we connect you with the soul of Morocco.",
+      founderRole: "Founder, Atlass Tours",
       statsTitle: "Our Values",
-      whyChooseTitle: "Why Choose Tazwit",
+      whyChooseTitle: "Why Choose Atlass",
       stat1: "Authenticity",
       stat1Desc: "We believe in genuine connections. Our tours take you beyond the tourist traps to meet real people and experience true Moroccan hospitality.",
       stat2: "Safety First",
@@ -117,7 +117,7 @@ export const translations = {
       viewAll: 'View All Experiences',
     },
     card: {
-      duration: 'Duration: Half Day', 
+      duration: 'Duration: Half Day',
       details: 'Details',
     },
     testimonials: {
@@ -201,11 +201,11 @@ export const translations = {
     },
     aboutPage: {
       subtitle: "Notre Voyage & Passion",
-      introTitle: "Bienvenue chez Tazwit Tours",
-      introText: "Tazwit Tours est né d'un amour profond pour Agadir et ses merveilles environnantes. Nous avons commencé comme un petit groupe de guides locaux passionnés par le partage des joyaux cachés de la région du Souss. Aujourd'hui, nous sommes fiers d'être une agence leader reconnue pour son authenticité, sa chaleur et ses récits inoubliables. Nous ne vous montrons pas seulement des lieux ; nous vous connectons à l'âme du Maroc.",
-      founderRole: "Fondateur, Tazwit Tours",
+      introTitle: "Bienvenue chez Atlass Tours",
+      introText: "Atlass Tours est né d'un amour profond pour Agadir et ses merveilles environnantes. Nous avons commencé comme un petit groupe de guides locaux passionnés par le partage des joyaux cachés de la région du Souss. Aujourd'hui, nous sommes fiers d'être une agence leader reconnue pour son authenticité, sa chaleur et ses récits inoubliables. Nous ne vous montrons pas seulement des lieux ; nous vous connectons à l'âme du Maroc.",
+      founderRole: "Fondateur, Atlass Tours",
       statsTitle: "Nos Valeurs",
-      whyChooseTitle: "Pourquoi Choisir Tazwit",
+      whyChooseTitle: "Pourquoi Choisir Atlass",
       stat1: "Authenticité",
       stat1Desc: "Nous croyons aux liens authentiques. Nos visites vous emmènent au-delà des pièges à touristes pour rencontrer de vraies personnes et vivre la véritable hospitalité marocaine.",
       stat2: "Sécurité d'abord",
@@ -543,7 +543,7 @@ export const translations = {
       viewAll: 'ⵥⵕ ⴽⵓⵍⵍⵓ ⵜⵉⵔⵎⵉⵜⵉⵏ',
     },
     card: {
-      duration: 'ⴰⵣⵎⵣ: ⴰⵣⴳⵏ ⵡⴰⵙⵙ', 
+      duration: 'ⴰⵣⵎⵣ: ⴰⵣⴳⵏ ⵡⴰⵙⵙ',
       details: 'ⵜⴰⴼⵙⵉⵍⵉⵏ',
     },
     testimonials: {

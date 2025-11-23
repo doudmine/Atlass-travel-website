@@ -5,7 +5,7 @@ export const agadirHeroImage = "/images/agadir-hero.jpg";
 export const agadirMarinaImage = "/images/agadir-marina.jpg";
 export const agadirSoukImage = "/images/agadir-souk-thumb.jpg";
 export const agadirKasbahImage = "/images/agadir-kasbah.jpg";
-export const taghazoutHeroImage = "/images/taghazout-hero.jpg";
+export const taghazoutHeroImage = "/images/Taghazout-beach-boats.jpg";
 export const taghazoutAnchorImage = "/images/taghazout-anchor.jpg";
 export const taghazoutBoatsImage = "/images/taghazout-boats.jpg";
 export const taghazoutSurfImage = "/images/taghazout-surf.jpg";
@@ -433,8 +433,8 @@ export const testimonials: Testimonial[] = [
     id: 2,
     name: "Marco Barnaba",
     text: {
-      en: "Beautiful experience with Tazwit tour, Mohamed the driver very helpful, then quad and camels people very kind. 100% recommended.",
-      fr: "Belle expérience avec Tazwit tour, Mohamed le chauffeur très serviable, puis les gens du quad et des chameaux très gentils. Recommandé à 100%.",
+      en: "Beautiful experience with Atlass tour, Mohamed the driver very helpful, then quad and camels people very kind. 100% recommended.",
+      fr: "Belle expérience avec Atlass tour, Mohamed le chauffeur très serviable, puis les gens du quad et des chameaux très gentils. Recommandé à 100%.",
       ar: "تجربة جميلة مع جولة تازويت، محمد السائق كان متعاونًا للغاية، وأشخاص الدراجات الرباعية والجمال طيبون للغاية. موصى به 100٪.",
       zgh: "ⵜⴰⵔⵎⵉⵜ ⵉⴼⵓⵍⴽⵉⵏ ⴷ ⵜⴰⵣⵡⵉⵜ ⵜⵓⵔ, ⵎⵓⵃⴰⵎⵎⴰⴷ ⴰⵎⵙⵓⴷⴷⵓ ⵉⵄⴰⵡⵏ ⴱⴰⵀⵔⴰ, ⵓⵍⴰ ⵉⵎⴷⴷⵓⴽⴽⴰⵍ ⵏ ⴽⵡⴰⴷ ⴷ ⵉⵍⵖⵎⴰⵏ ⴰⵢⵜ ⵓⵍ ⵉⴼⵓⵍⴽⵉⵏ."
     },
@@ -451,8 +451,8 @@ export const testimonials: Testimonial[] = [
     id: 3,
     name: "Vicki Smith",
     text: {
-      en: "Arrived in Agadir last night booked in for the traditional Hamman through Tazwit tours and it was amazing the ladies were fantastic.",
-      fr: "Arrivé à Agadir hier soir, réservé pour le hammam traditionnel via Tazwit tours et c'était incroyable, les dames étaient fantastiques.",
+      en: "Arrived in Agadir last night booked in for the traditional Hamman through Atlass tours and it was amazing the ladies were fantastic.",
+      fr: "Arrivé à Agadir hier soir, réservé pour le hammam traditionnel via Atlass tours et c'était incroyable, les dames étaient fantastiques.",
       ar: "وصلنا إلى أكادير الليلة الماضية وحجزنا للحمام التقليدي عبر جولات تازويت وكان رائعًا، السيدات كن رائعات.",
       zgh: "ⵏⵍⴽⵎ ⴰⴳⴰⴷⵉⵔ ⵉⴹⴳⴰⵎ, ⵏⵃⵊⵣ ⵃⵎⵎⴰⵎ ⴰⵎⵢⵓⵔⴰⵏ ⴷ ⵜⴰⵣⵡⵉⵜ ⵜⵓⵔ ⵉⴳⴰ ⴰⵖⵓⴷⴰⵏ, ⵜⵉⵎⵖⴰⵔⵉⵏ ⴼⵓⵍⴽⵉⵏⵜ."
     },

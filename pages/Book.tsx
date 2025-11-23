@@ -70,7 +70,7 @@ const Book: React.FC = () => {
                                 <div className="bg-emerald-800 p-3 rounded-xl"><Mail size={20} /></div>
                                 <div>
                                     <span className="block text-xs text-emerald-300 uppercase tracking-wider">{t.bookPage.labels.email}</span>
-                                    <a href="mailto:contact@tazwittour.com" className="font-medium hover:text-emerald-300 transition-colors">contact@tazwittour.com</a>
+                                    <a href="mailto:contact@Atlasstour.com" className="font-medium hover:text-emerald-300 transition-colors">contact@Atlasstour.com</a>
                                 </div>
                             </div>
                             <div className="flex items-center gap-4">
